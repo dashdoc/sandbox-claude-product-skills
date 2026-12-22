@@ -53,6 +53,7 @@ Then start a new session to load the updated skills.
 | `/shaping-steal` | Benchmark competitor UX and import screenshots to FigJam |
 | `/shaping-success` | Define success criteria and metrics for a pitch |
 | `/visual-benchmark` | Benchmark a competitor and add it (screens, journey, stickies) to the Community or the general (TMS) Visual Benchmark FigJam board |
+| `/plan-analytics-event` | Plan a Mixpanel event (also read by Screeb and Planhat) and write the Linear ticket; check it and update Lexicon after release. Developers build it with `add-analytics-event` in the dashdoc repo |
 
 ### Releasing
 
