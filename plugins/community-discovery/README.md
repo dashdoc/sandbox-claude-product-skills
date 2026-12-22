@@ -17,6 +17,18 @@ Ideas that come up along the way (from interviews, the team, your own head) have
 |-------|--------------|
 | `/idea-frame` | Challenge an idea against customer evidence, place it in the Figma opportunity tree as solution blocks, and formalise it in one shaping-format frame (journey logigrams, hypotheses, evidence, backtest spec), hyperlinked both ways |
 
+## Survey outreach
+
+The quantitative follow-up to the interviews: send the Community opportunity-gap survey in waves.
+
+| Step | Skill | What it does |
+|------|-------|--------------|
+| 1 | `/survey-target-list` | Pick the next wave: one contact per group, checks the person still seems to be there |
+| 2 | `/survey-outreach-drafts` | Personal survey links and Gmail drafts — never sends |
+| 3 | `/survey-followup-check` | Log sends, bounces and answers, list who is due one reminder |
+
+They also need Google Sheets, Planhat and the opportunity tree (`product-dashdoc` plugin).
+
 ## Needs
 
 - Connectors: Notion, Harvestr (read), Gmail, Google Drive, Google Calendar, HubSpot, Metabase. Linear is optional. Figma (for `/idea-frame`).
