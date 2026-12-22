@@ -1,6 +1,6 @@
 # Survey email templates
 
-The text is not stored here. Take it from the PM's latest sent survey email (`in:sent subject:questionnaire OR subject:cuestionario`), which is always the newest wording. No sent email yet: ask the PM for the text. Draft from the structure below only to propose a first version.
+The text is not stored here. Take it from the PM's latest sent email **for this survey** (`in:sent subject:questionnaire OR subject:cuestionario`, check the topic), which is always the newest wording. No sent email yet: ask the PM for the text. Draft from the structure below only to propose a first version.
 
 ## Structure
 

@@ -19,7 +19,7 @@ Ideas that come up along the way (from interviews, the team, your own head) have
 
 ## Survey outreach
 
-The quantitative follow-up to the interviews: send the Community opportunity-gap survey in waves.
+The quantitative follow-up to the interviews: send a survey from the opportunity tree in waves. Each skill first asks which survey.
 
 | Step | Skill | What it does |
 |------|-------|--------------|

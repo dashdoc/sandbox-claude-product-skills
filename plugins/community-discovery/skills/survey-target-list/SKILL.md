@@ -1,24 +1,26 @@
 ---
 name: survey-target-list
-description: Pick the next wave (default 30) of Community opportunity-gap survey invitees from the tracking sheet — one contact per parent group, checks that each person still seems to be there (Planhat, HubSpot, past bounces), drops people already contacted or in the interview pipeline, replaces bounced contacts, and moves the wave's rows in the sheet after confirmation. Use when the PM says "prepare the next survey wave", "next batch of 30", "who should get the survey next", "replace the bounced ones", or "survey-target-list". No drafts here (see survey-outreach-drafts).
+description: Pick the next wave (default 30) of invitees for a survey, from its tracking sheet — one contact per parent group, checks that each person still seems to be there (Planhat, HubSpot, past bounces), drops people already contacted or in the interview pipeline, replaces bounced contacts, and moves the wave's rows in the sheet after confirmation. Use when the PM says "prepare the next survey wave", "next batch of 30", "who should get the survey next", "replace the bounced ones", or "survey-target-list". No drafts here (see survey-outreach-drafts).
 ---
 
 # survey-target-list — Who gets the survey next?
 
 Step 1 of the survey workflow: list (here) → drafts (`survey-outreach-drafts`) → sends, bounces, answers (`survey-followup-check`).
 
-Read [references/survey-sheet.md](references/survey-sheet.md) first: ids, columns, contact data rule.
+**First, ask the PM which survey** this is about, and its tracking sheet, unless they already named them in this conversation. Never assume it is the last one used.
+
+Then read [references/survey-sheet.md](references/survey-sheet.md): where things live, columns, contact data rule.
 
 ## Step 1 — Where are we?
 
-Read `README` (method, quotas) and `Contacts` including the header row. Report: invited per wave, delivered vs bounced, completed, backlog size per persona and language. Name the persona that is furthest from its quota (the shipper side is the binding one).
+Read `README` (method, quotas) and `Contacts` including the header row. Report: invited per wave, delivered vs bounced, completed, backlog size per persona and language. Name the persona that is furthest from its quota.
 
 ## Step 2 — Pick candidates from `Backlog`
 
 Priority:
 1. People the PM names (move them up if already listed, never duplicate the row).
 2. Replacements for bounced contacts, same company or group.
-3. The persona furthest from its quota: confirmed logistics or purchasing title, larger carrier panel, buying role known.
+3. The persona furthest from its quota: best fit with the audience criteria in the sheet's `README` (job title, size, buying role).
 
 Drop, and say why:
 - already has a `First email date`, or in an earlier wave

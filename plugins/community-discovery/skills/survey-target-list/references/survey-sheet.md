@@ -2,20 +2,24 @@
 
 Used by `survey-target-list`, `survey-outreach-drafts`, `survey-followup-check`. No ids here: look them up.
 
+## Ask first
+
+**First, ask the PM which survey** this is about, and its tracking sheet, unless they already named them in this conversation. Never assume it is the last one used. To help them choose, show the titles from `list_questionnaires`.
+
 ## Where things live
 
 | What | How to find it |
 |---|---|
-| Survey | Opportunity tree MCP (`product-dashdoc` plugin): `list_questionnaires`, the one titled "Opportunity gap survey" |
+| Survey | Opportunity tree MCP (`product-dashdoc` plugin): the questionnaire the PM picked |
 | Personal link | `https://product.dashdoc.com/q/{invitation id}` |
-| Tracking sheet | Drive search "Community survey: audience frame", or ask the PM once. Tabs `README` (audience method), `Contacts` |
+| Tracking sheet | The one the PM gives for this survey. Expected tabs: `README` (audience method), `Contacts` |
 | HubSpot BCC | Copy it from the BCC of the PM's latest sent survey email (it is personal to each sender) |
 
 ## `Contacts` columns
 
 **Read the header row before every write.** The PM moves and adds columns; writing by position once erased data.
 
-Layout in December 2026:
+Typical layout (another survey's sheet may differ):
 
 | Col | Header | Col | Header |
 |---|---|---|---|

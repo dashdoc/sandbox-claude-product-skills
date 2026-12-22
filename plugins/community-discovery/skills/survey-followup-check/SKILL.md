@@ -1,13 +1,15 @@
 ---
 name: survey-followup-check
-description: Log and watch the Community opportunity-gap survey outreach — find which drafts were really sent, bounces and out-of-office replies, read survey progress in the opportunity tree, update the tracking sheet, and list who is due one reminder. Use when the PM says "I've sent the survey emails, update the listing", "who answered the survey", "any bounces", "who needs a survey reminder", or "survey-followup-check".
+description: Log and watch the outreach of a survey — find which drafts were really sent, bounces and out-of-office replies, read survey progress in the opportunity tree, update the tracking sheet, and list who is due one reminder. Use when the PM says "I've sent the survey emails, update the listing", "who answered the survey", "any bounces", "who needs a survey reminder", or "survey-followup-check".
 ---
 
 # survey-followup-check — Sent, bounced, started, completed
 
 Step 3 of the survey workflow. Writes only the tracking sheet. Never sends, never creates drafts.
 
-Read [the sheet facts](../survey-target-list/references/survey-sheet.md). **Read the header row before writing.**
+**First, ask the PM which survey** this is about, and its tracking sheet, unless they already named them in this conversation. Never assume it is the last one used.
+
+Then read [the sheet facts](../survey-target-list/references/survey-sheet.md). **Read the header row before writing.**
 
 ## Step 1 — What was really sent
 
@@ -17,7 +19,7 @@ Gmail is the truth, not the draft batch: the PM often holds some back.
 
 ## Step 2 — What came back
 
-`after:YYYY/MM/DD (from:mailer-daemon OR from:postmaster OR subject:"automatique" OR subject:"Automatic reply" OR subject:"Undeliverable" OR subject:"Re: Dashdoc Community")`
+`after:YYYY/MM/DD (from:mailer-daemon OR from:postmaster OR subject:"automatique" OR subject:"Automatic reply" OR subject:"Undeliverable" OR subject:"Re: <subject of this survey's email>")`
 
 | Signal | Sheet |
 |---|---|

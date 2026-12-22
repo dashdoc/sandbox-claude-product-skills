@@ -1,13 +1,15 @@
 ---
 name: survey-outreach-drafts
-description: Create the Gmail DRAFTS for a wave of the Community opportunity-gap survey — declare each person in the opportunity tree to get a personal link, write the link in the tracking sheet, draft one email per contact in their language with the link as plain text (so Gmail does not wrap it in a google.com redirect), HubSpot BCC and signature, then verify every draft. Never sends. Use when the PM says "draft the survey emails", "emails for Wave 3", "create the survey links", "survey-outreach-drafts", or after survey-target-list.
+description: Create the Gmail DRAFTS for a wave of a survey — declare each person in the opportunity tree to get a personal link, write the link in the tracking sheet, draft one email per contact in their language with the link as plain text (so Gmail does not wrap it in a google.com redirect), HubSpot BCC and signature, then verify every draft. Never sends. Use when the PM says "draft the survey emails", "emails for Wave 3", "create the survey links", "survey-outreach-drafts", or after survey-target-list.
 ---
 
 # survey-outreach-drafts — One link and one draft per person, never sent
 
 Step 2 of the survey workflow. **Only creates drafts.** The PM sends.
 
-Read [the sheet facts](../survey-target-list/references/survey-sheet.md) and [the templates](references/email-templates.md).
+**First, ask the PM which survey** this is about, and its tracking sheet, unless they already named them in this conversation. Never assume it is the last one used.
+
+Then read [the sheet facts](../survey-target-list/references/survey-sheet.md) and [the templates](references/email-templates.md).
 
 ## Step 1 — Batch
 
